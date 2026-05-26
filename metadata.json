@@ -1,0 +1,6 @@
+{
+  "name": "Agneis",
+  "description": "Premium messenger app styled with a gorgeous, fluid ocean theme. Features real-time AI chats, live CameraX video calls, microphone visualizers, and local storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
